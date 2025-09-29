@@ -1,0 +1,40 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EFEFEF">
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/tv_instruction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="Follow the Breathing Animation"
+        android:textColor="#333"
+        android:textSize="24dp"
+        android:textStyle="bold" />
+
+    <!-- Full-screen ImageView for the GIF -->
+
+    <!-- Back Button (Image) below the ImageView -->
+
+    <ImageView
+        android:id="@+id/breathing_image"
+        android:layout_width="match_parent"
+        android:layout_height="600dp"
+        android:layout_below="@id/tv_instruction"
+        android:layout_marginTop="4dp"
+        android:contentDescription="Breathing Animation" />
+
+    <ImageView
+        android:id="@+id/backButton"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/breathing_image"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/back"
+        android:contentDescription="Back Button" />
+
+</RelativeLayout>

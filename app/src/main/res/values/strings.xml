@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Breathing Meditation App</string>
+    <string name="meditation">Yoga</string>
+    <string name="breathing_exercise">Breathing Exercise</string>
+    <string name="soundscapes">Soothing sounds</string>
+    <string name="relaxing_games"> Relaxing games</string>
+</resources>
